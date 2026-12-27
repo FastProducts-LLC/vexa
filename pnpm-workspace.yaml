@@ -31,3 +31,8 @@ overrides:
   # handling in adm-zip <0.6.1, reached only in onnxruntime-node's postinstall unpack of its own
   # runtime archive.
   "adm-zip@<0.6.1": ">=0.6.1"
+  # Security floors: sharp 0.35.5, ws 8.23.0, parse5 8.1.1.
+  # All stay within the current major (sharp: same floor as clients/terminal/package.json).
+  "sharp@<0.35.5": "^0.35.5"
+  "ws@>=8 <8.23.0": "^8.23.0"
+  "parse5@>=8 <8.1.1": "^8.1.1"
